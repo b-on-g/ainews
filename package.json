@@ -1,6 +1,6 @@
 {
   "name": "bog_ainews_app",
-  "version": "0.0.20261229153020",
+  "version": "0.0.20261230144646",
   "exports": {
     "node": {
       "import": "./node.mjs",
